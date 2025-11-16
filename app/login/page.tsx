@@ -15,21 +15,72 @@ const page = () => {
 
             {/* O'ng div */}
             <div className="w-1/2 h-full flex justify-center items-center">
-                <div className="w-[554px] h-[711px] border-2 border-black flex flex-col justify-center items-center mt-20 ml-20 rounded-3xl gap-8">
-                    {/* gap-8 bilan elementlar orasiga bo'shliq qo'shildi */}
-                    <h1 className="text-black font-poppins text-4xl text-center">
-                        Welcome to Learning..!
+                <div className="w-[500px] p-8 flex flex-col justify-center items-center bg-white/20 backdrop-blur-lg border border-white/30 rounded-3xl gap-6 shadow-lg">
+                    <h1 className="text-black font-poppins text-3xl text-center font-semibold">
+                        Welcome to Learning!
                     </h1>
+
                     <div className="w-[359px] h-[59px]  bg-[#75c9ca] gap-5 flex justify-center items-center rounded-4xl">
-                        <button className='duration-200 text-white w-[146px] h-11 rounded-3xl bg-[#75c9ca] hover:bg-[#49BBBD] text-2xl font-semibold'>Login</button>
+                        <button className='duration-200 text-white w-[146px] h-11 rounded-3xl bg-[#49BBBD] text-2xl font-semibold'>Login</button>
                         <Link href={'/register'}>
-                            <button className="duration-200 text-white w-[146px] h-11 rounded-3xl bg-[#49BBBD] text-2xl font-semibold">
+                            <button className="duration-200 text-white w-[146px] h-11 rounded-3xl bg-[#75c9ca] hover:bg-[#49BBBD] text-2xl font-semibold">
                                 Register
                             </button>
                         </Link>
                     </div>
+
+                    <p className='text-gray-700 text-center'>
+                        O‘quv panelingizga xavfsiz kirish uchun login qiling
+                    </p>
+
+                    {/* Username Input */}
+                    <div className="w-full relative">
+                        <input
+                            type="text"
+                            id="username"
+                            className="peer w-full h-12 border-2 border-green-600 rounded-3xl px-4 pt-4 pb-2 text-black focus:outline-none focus:border-[#49BBBD] placeholder-transparent"
+                            placeholder="User name"
+                        />
+                        <label
+                            htmlFor="username"
+                            className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-500 text-base peer-placeholder-shown:top-1/2 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:-top-2 peer-focus:text-sm peer-focus:text-[#49BBBD] transition-all"
+                        >
+                            User name
+                        </label>
+                    </div>
+
+                    {/* Password Input */}
+                    <div className="w-full relative">
+                        <input
+                            type="password"
+                            id="password"
+                            className="peer w-full h-12 border-2 border-green-600 rounded-3xl px-4 pt-4 pb-2 text-black focus:outline-none focus:border-[#49BBBD] placeholder-transparent"
+                            placeholder="Password"
+                        />
+                        <label
+                            htmlFor="password"
+                            className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-500 text-base peer-placeholder-shown:top-1/2 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:-top-2 peer-focus:text-sm peer-focus:text-[#49BBBD] transition-all"
+                        >
+                            Password
+                        </label>
+                    </div>
+
+                    <button className="w-full h-12 rounded-3xl bg-[#49BBBD] text-white font-semibold text-lg hover:bg-[#38a4a6] transition duration-200">
+                        Sign In
+                    </button>
                 </div>
             </div>
+
+
+
+
+
+
+
+
+
+
+
         </div>
     );
 };
