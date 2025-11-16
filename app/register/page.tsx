@@ -9,7 +9,7 @@ const page = () => {
       <div className="w-1/2 h-full flex flex-col justify-center items-center">
         <img
           className="w-[800px] rounded-3xl animate-fadeIn"
-          src="/images/girl.svg"
+          src="/images/surat.svg"
           alt="Student learning"
         />
       </div>
