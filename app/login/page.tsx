@@ -1,3 +1,4 @@
+"use client";
 import Link from 'next/link';
 import React from 'react';
 
@@ -5,7 +6,7 @@ const page = () => {
     return (
         <div className="w-full h-screen flex text-white text-4xl">
             {/* Chap div */}
-            <div className="w-1/2 h-full flex flex-col justify-center items-center">
+            <div className="w-1/2 h-full flex flex-col justify-center items-center animate-fadeIn">
                 <img
                     className="w-[800px] rounded-3xl"
                     src="/images/girl.svg"
@@ -15,7 +16,7 @@ const page = () => {
 
             {/* O'ng div */}
             <div className="w-1/2 h-full flex justify-center items-center">
-                <div className="w-[500px] p-8 flex flex-col justify-center items-center bg-white/20 backdrop-blur-lg border border-white/30 rounded-3xl gap-6 shadow-lg">
+                <div className="w-[500px] p-8 flex flex-col justify-center items-center bg-white/20 backdrop-blur-lg border border-white/30 rounded-3xl gap-6 shadow-lg animate-slideInRight">
                     <h1 className="text-black font-poppins text-3xl text-center font-semibold">
                         Welcome to Learning!
                     </h1>
@@ -38,7 +39,7 @@ const page = () => {
                         <input
                             type="text"
                             id="username"
-                            className="peer w-full h-12 border-2 border-green-600 rounded-3xl px-4 pt-4 pb-2 text-black focus:outline-none focus:border-[#49BBBD] placeholder-transparent"
+                            className="peer w-full h-12 border-2 border-b-blue-400 rounded-3xl px-4 pt-4 pb-2 text-black focus:outline-none focus:border-[#49BBBD] placeholder-transparent"
                             placeholder="User name"
                         />
                         <label
@@ -54,7 +55,7 @@ const page = () => {
                         <input
                             type="password"
                             id="password"
-                            className="peer w-full h-12 border-2 border-green-600 rounded-3xl px-4 pt-4 pb-2 text-black focus:outline-none focus:border-[#49BBBD] placeholder-transparent"
+                            className="peer w-full h-12 border-2 border-b-blue-400 rounded-3xl px-4 pt-4 pb-2 text-black focus:outline-none focus:border-[#49BBBD] placeholder-transparent"
                             placeholder="Password"
                         />
                         <label
@@ -71,16 +72,23 @@ const page = () => {
                 </div>
             </div>
 
-
-
-
-
-
-
-
-
-
-
+            {/* Animations */}
+            <style jsx>{`
+              @keyframes fadeIn {
+                from { opacity: 0; }
+                to { opacity: 1; }
+              }
+              .animate-fadeIn {
+                animation: fadeIn 1.2s ease-in-out forwards;
+              }
+              @keyframes slideInRight {
+                from { transform: translateX(50px); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+              }
+              .animate-slideInRight {
+                animation: slideInRight 1s ease forwards;
+              }
+            `}</style>
         </div>
     );
 };
